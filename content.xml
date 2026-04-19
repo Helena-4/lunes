@@ -1,0 +1,887 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202604192008393VFWHU</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260419200839W9GWHL</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Aquiles</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776622094745</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mo62x9qk-m7tjzoue9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Introducción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Aquiles</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo62x9qk-m7tjzoue9</odePageId>
+      <odeBlockId>block-1775485238309-0f7iq5jui</odeBlockId>
+      <blockName>Aquiles</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo62x9qk-m7tjzoue9</odePageId>
+          <odeBlockId>block-1775485238309-0f7iq5jui</odeBlockId>
+          <odeIdeviceId>idevice-1775485238306-icaqzu974</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;"><strong>Día 22: Prueba</strong></span></p>
+<p><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;"><strong>Aquiles</strong></span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">La leyenda de Aquiles es una de las más ricas y antiguas de la mitología griega. Debe su celebridad, ante todo, a la <em>Ilíada</em>, cuyo tema no es la conquista de Troya, sino la cólera de Aquiles, que, en el curso de la expedición, estuvo a punto de producir la pérdida del ejército griego. Así, el poema épico más leído de toda la Antigüedad contribuyó a popularizar las aventuras del héroe. Otros poetas y las leyendas populares se apoderaron de su protagonista y se las ingeniaron para completar la narración de su vida, inventando episodios que colmaron las lagunas de los relatos homéricos. De este modo fue creándose poco a poco un ciclo de Aquiles, sobrecargado con frecuencia de incidentes y leyendas muchas veces divergentes, que inspiró a los poetas trágicos y épicos de toda la Antigüedad, hasta la época romana.</span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775485238306-icaqzu974","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\"><strong>Día 22: Prueba</strong></span></p>\n<p><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\"><strong>Aquiles</strong></span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">La leyenda de Aquiles es una de las más ricas y antiguas de la mitología griega. Debe su celebridad, ante todo, a la <em>Ilíada</em>, cuyo tema no es la conquista de Troya, sino la cólera de Aquiles, que, en el curso de la expedición, estuvo a punto de producir la pérdida del ejército griego. Así, el poema épico más leído de toda la Antigüedad contribuyó a popularizar las aventuras del héroe. Otros poetas y las leyendas populares se apoderaron de su protagonista y se las ingeniaron para completar la narración de su vida, inventando episodios que colmaron las lagunas de los relatos homéricos. De este modo fue creándose poco a poco un ciclo de Aquiles, sobrecargado con frecuencia de incidentes y leyendas muchas veces divergentes, que inspiró a los poetas trágicos y épicos de toda la Antigüedad, hasta la época romana.</span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo62x9qm-ozu2a2n8r</odePageId>
+  <odeParentPageId>page-mo62x9qk-m7tjzoue9</odeParentPageId>
+  <pageName>Infancia</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Infancia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Infancia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Infancia</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo62x9qm-ozu2a2n8r</odePageId>
+      <odeBlockId>block-1775485730588-v7jzd2f2i</odeBlockId>
+      <blockName>Infancia</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo62x9qm-ozu2a2n8r</odePageId>
+          <odeBlockId>block-1775485730588-v7jzd2f2i</odeBlockId>
+          <odeIdeviceId>idevice-1775485730586-ym9jx1vvn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Aquiles era hijo de Peleo, quien reinaba en la ciudad de Ptía, en Tesalia. Es descendiente directo, por su padre, de la raza de Zeus, y su madre es una diosa, Tetis, hija de Océano, el dios del Océano. Las versiones no andan de acuerdo en lo relativo a su educación. Ora nos lo presentan como criado por su madre en la casa paterna, bajo la dirección de su preceptor Fénix o del centauro Quirón, ora nos cuentan que fue la causa inocente de una riña entre su padre y su madre, y que, habiendo ésta abandonado a su marido, fue confiado el niño al referido centauro, el cual habitaba en el monte Pelión. Tetis, por ser diosa, había formado con el mortal Peleo una unión que no podía ser duradera; demasiadas diferencias separaban a los esposos. Aquiles -dicen- era el séptimo hijo del matrimonio, y Tetis había intentado eliminar de la naturaleza de cada uno de ellos los elementos mortales aportados por Peleo. Para ello los sometía a la acción del fuego, el cual los mataba. Pero cuando nació el séptimo hijo, Peleo se puso al acecho y sorprendió a Tetis en el momento de efectuar su peligroso experimento. Le arrancó el niño, que salió con sólo los labios y el huesecillo del pie derecho quemados. Tetis, enojada, volvióse al seno del mar, a vivir con sus hermanas. Habiendo salvado a su hijo, Peleo llamó al centauro Quirón, experto en el arte de la medicina, para que sustituyese el hueso quemado. A este fin, Quirón desenterró un gigante, Dámiso, que, en vida, había sido un corredor extraordinario, y puso en lugar del hueso que faltaba el correspondiente del gigante. Ello explica las aptitudes de corredor que tanto distinguieron a Aquiles. Otra leyenda, en fin, afirma que, en su infancia, Aquiles fue bañado por su madre en las aguas del Éstige, el río infernal. Esta agua tenía la virtud de hacer invulnerables a todos los que en ella se sumergían. Sin embargo, el talón por el que Tetis sostenía al niño, no fue tocado por el agua milagrosa, y quedó vulnerable.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">En el Pelión, Aquiles quedó al cuidado de la madre del Centauro, Fílira, y de su esposa, la ninfa Cariclo. Ya mayor, empezó a ejercitarse en la caza y la doma de caballos, así como en la medicina. Además, aprendió a cantar y a tocar la lira, y Quirón. Lo ilustraba acerca de las virtudes antiguas: el desprecio de los bienes de este mundo, el horror a la mentira, la moderación, la resistencia a las malas pasiones y al dolor. Era alimentado exclusivamente de entrañas de leones y jabalíes, para comunicarle la fuerza de estos animales; de miel -que debía conferirle dulzura y persuasión- y de médula de oso. Finalmente, Quirón fue quien le dio el nombre de Aquiles, pues antes lo llamaban Ligirón. </span></p>
+<p style="text-align: justify;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775485730586-ym9jx1vvn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">Aquiles era hijo de Peleo, quien reinaba en la ciudad de Ptía, en Tesalia. Es descendiente directo, por su padre, de la raza de Zeus, y su madre es una diosa, Tetis, hija de Océano, el dios del Océano. Las versiones no andan de acuerdo en lo relativo a su educación. Ora nos lo presentan como criado por su madre en la casa paterna, bajo la dirección de su preceptor Fénix o del centauro Quirón, ora nos cuentan que fue la causa inocente de una riña entre su padre y su madre, y que, habiendo ésta abandonado a su marido, fue confiado el niño al referido centauro, el cual habitaba en el monte Pelión. Tetis, por ser diosa, había formado con el mortal Peleo una unión que no podía ser duradera; demasiadas diferencias separaban a los esposos. Aquiles -dicen- era el séptimo hijo del matrimonio, y Tetis había intentado eliminar de la naturaleza de cada uno de ellos los elementos mortales aportados por Peleo. Para ello los sometía a la acción del fuego, el cual los mataba. Pero cuando nació el séptimo hijo, Peleo se puso al acecho y sorprendió a Tetis en el momento de efectuar su peligroso experimento. Le arrancó el niño, que salió con sólo los labios y el huesecillo del pie derecho quemados. Tetis, enojada, volvióse al seno del mar, a vivir con sus hermanas. Habiendo salvado a su hijo, Peleo llamó al centauro Quirón, experto en el arte de la medicina, para que sustituyese el hueso quemado. A este fin, Quirón desenterró un gigante, Dámiso, que, en vida, había sido un corredor extraordinario, y puso en lugar del hueso que faltaba el correspondiente del gigante. Ello explica las aptitudes de corredor que tanto distinguieron a Aquiles. Otra leyenda, en fin, afirma que, en su infancia, Aquiles fue bañado por su madre en las aguas del Éstige, el río infernal. Esta agua tenía la virtud de hacer invulnerables a todos los que en ella se sumergían. Sin embargo, el talón por el que Tetis sostenía al niño, no fue tocado por el agua milagrosa, y quedó vulnerable.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">En el Pelión, Aquiles quedó al cuidado de la madre del Centauro, Fílira, y de su esposa, la ninfa Cariclo. Ya mayor, empezó a ejercitarse en la caza y la doma de caballos, así como en la medicina. Además, aprendió a cantar y a tocar la lira, y Quirón. Lo ilustraba acerca de las virtudes antiguas: el desprecio de los bienes de este mundo, el horror a la mentira, la moderación, la resistencia a las malas pasiones y al dolor. Era alimentado exclusivamente de entrañas de leones y jabalíes, para comunicarle la fuerza de estos animales; de miel -que debía conferirle dulzura y persuasión- y de médula de oso. Finalmente, Quirón fue quien le dio el nombre de Aquiles, pues antes lo llamaban Ligirón. </span></p>\n<p style=\"text-align: justify;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo62x9qm-nx48txrcw</odePageId>
+  <odeParentPageId>page-mo62x9qk-m7tjzoue9</odeParentPageId>
+  <pageName>Partida para Troya</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Partida para Troya</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Partida para Troya</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo62x9qm-nx48txrcw</odePageId>
+      <odeBlockId>block-1775486947403-acnbjt2r0</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo62x9qm-nx48txrcw</odePageId>
+          <odeBlockId>block-1775486947403-acnbjt2r0</odeBlockId>
+          <odeIdeviceId>idevice-1775486947400-15hq4xwj8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><span style="font-size: 14pt;">En la <em>Ilíada</em>, Aquiles, decide participar en la expedición de Troya, correspondiendo a una invitación personal que Néstor, Ulises y Patroclo fueron a hacerle a Tesalia. Marcha al frente de una flota de 50 naves, que transporta un cuerpo de mirmidones. Va acompañado por su amigo Patroclo y su preceptor Fénix. En el momento de partir, Peleo fórmula el voto de consagrar al río Esperqueo -que regaba su reino-los cabellos de su hijo, si este volvía sano y salvo de la expedición. Por su parte, Tetis, advierte a Aquiles del fin que le aguarda: si va a Troya, su fama será inmensa, pero breve su vida. Si se queda, en cambio, vivirá muchos años, pero sin gloria. Sin vacilar, aquiles, opta por la vida corta y gloriosa. Tales la tradición homérica. Pero los poetas posteriores, sobre todo los trágicos, narran esta partida de una manera muy distinta. Dicen que un oráculo había revelado Peleo (o a Tetis) que Aquiles moriría frente a Troya. Cuando entre los griegos se debatió la cuestión de marchar al Asia contra la ciudad de Príamo, Peleo (o Tetis) trató de ocultar al muchacho, vistiéndolo de doncella y recluyéndolo en la corte de Licomedes, rey de Esciro, donde compartía la vida de las hijas del monarca. Allí pasó nueve años. Llamábanlo Pirra (es decir,<</span><la rubia="">>) por sus cabellos de un rubio de fuego. Bajo este disfraz se unió a Deidamía, una de las hijas del Licomedes, con la que tuvo un hijo, Neoptólemo que, más adelante, debería llamarse Pirro. Pero el disfraz fue inútil para burlar el destino. Odiseo había sabido, por mediación del adivino, Calcante, que Troya no podría tomarse sin la intervención de Aquiles. Inmediatamente salió en su busca, y acabó por enterarse del lugar de su retiro. Presentose entonces en la corte de Esciro disfrazado de mercader, y, entrando en el aposento de las mujeres, ofreció sus mercancías. Las mujeres escogieron utensilios para abordar y telas, pero Odiseo había cuidado de mezclar armas preciosas con estos objetos. A ellas dirigióse inmediatamente la codicia de <<Pirra><pirra>>. Muy poco le costó a Odiseo persuadir al muchacho de que se descubriese. También se dice que, para estimular la manifestación del instinto bélico de Aquiles, Odiseo, imaginó otra treta: de repente hizo sonar la trompeta en el harén de Licomedes. Mientras las mujeres escapaban asustadas, sólo Aquiles permaneció firme, pidiendo armas; tan poderoso era en él el espíritu guerrero. Por tanto, Tetis y Peleo hubieron de resignarse a lo inevitable, y nada contrarió ya la vocación guerrera de Aquiles. Al salir de Áulide, donde se hallaba concentrada la flota griega, Tetis dio al héroe una armadura divina, ofrecida antaño por Hefesto a Peleo como regalo de boda. Añadió a ella los caballos que Posidón le había regalado en la misma ocasión. Además, en un último esfuerzo para conjurar el destino, colocó junto a su hijo a una esclava, cuya única misión era impedirle, con sus consejos, que diese muerte a un hijo de Apolo, pues un oráculo había revelado que Aquiles moriría de muerte violenta si mataba a un hijo de Apolo, sin dar más datos sobre él.</pirra></la></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775486947400-15hq4xwj8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><span style=\"font-size: 14pt;\">En la <em>Ilíada</em>, Aquiles, decide participar en la expedición de Troya, correspondiendo a una invitación personal que Néstor, Ulises y Patroclo fueron a hacerle a Tesalia. Marcha al frente de una flota de 50 naves, que transporta un cuerpo de mirmidones. Va acompañado por su amigo Patroclo y su preceptor Fénix. En el momento de partir, Peleo fórmula el voto de consagrar al río Esperqueo -que regaba su reino-los cabellos de su hijo, si este volvía sano y salvo de la expedición. Por su parte, Tetis, advierte a Aquiles del fin que le aguarda: si va a Troya, su fama será inmensa, pero breve su vida. Si se queda, en cambio, vivirá muchos años, pero sin gloria. Sin vacilar, aquiles, opta por la vida corta y gloriosa. Tales la tradición homérica. Pero los poetas posteriores, sobre todo los trágicos, narran esta partida de una manera muy distinta. Dicen que un oráculo había revelado Peleo (o a Tetis) que Aquiles moriría frente a Troya. Cuando entre los griegos se debatió la cuestión de marchar al Asia contra la ciudad de Príamo, Peleo (o Tetis) trató de ocultar al muchacho, vistiéndolo de doncella y recluyéndolo en la corte de Licomedes, rey de Esciro, donde compartía la vida de las hijas del monarca. Allí pasó nueve años. Llamábanlo Pirra (es decir,<</span><la rubia=\"\">>) por sus cabellos de un rubio de fuego. Bajo este disfraz se unió a Deidamía, una de las hijas del Licomedes, con la que tuvo un hijo, Neoptólemo que, más adelante, debería llamarse Pirro. Pero el disfraz fue inútil para burlar el destino. Odiseo había sabido, por mediación del adivino, Calcante, que Troya no podría tomarse sin la intervención de Aquiles. Inmediatamente salió en su busca, y acabó por enterarse del lugar de su retiro. Presentose entonces en la corte de Esciro disfrazado de mercader, y, entrando en el aposento de las mujeres, ofreció sus mercancías. Las mujeres escogieron utensilios para abordar y telas, pero Odiseo había cuidado de mezclar armas preciosas con estos objetos. A ellas dirigióse inmediatamente la codicia de <<Pirra><pirra>>. Muy poco le costó a Odiseo persuadir al muchacho de que se descubriese. También se dice que, para estimular la manifestación del instinto bélico de Aquiles, Odiseo, imaginó otra treta: de repente hizo sonar la trompeta en el harén de Licomedes. Mientras las mujeres escapaban asustadas, sólo Aquiles permaneció firme, pidiendo armas; tan poderoso era en él el espíritu guerrero. Por tanto, Tetis y Peleo hubieron de resignarse a lo inevitable, y nada contrarió ya la vocación guerrera de Aquiles. Al salir de Áulide, donde se hallaba concentrada la flota griega, Tetis dio al héroe una armadura divina, ofrecida antaño por Hefesto a Peleo como regalo de boda. Añadió a ella los caballos que Posidón le había regalado en la misma ocasión. Además, en un último esfuerzo para conjurar el destino, colocó junto a su hijo a una esclava, cuya única misión era impedirle, con sus consejos, que diese muerte a un hijo de Apolo, pues un oráculo había revelado que Aquiles moriría de muerte violenta si mataba a un hijo de Apolo, sin dar más datos sobre él.</pirra></la></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo62x9qm-t42zdv9zz</odePageId>
+  <odeParentPageId>page-mo62x9qk-m7tjzoue9</odeParentPageId>
+  <pageName>Primera expedición</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Primera expedición</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Primera expedición</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo62x9qm-t42zdv9zz</odePageId>
+      <odeBlockId>block-1775674127993-fvyyi683b</odeBlockId>
+      <blockName>Primera expedición</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo62x9qm-t42zdv9zz</odePageId>
+          <odeBlockId>block-1775674127993-fvyyi683b</odeBlockId>
+          <odeIdeviceId>idevice-1775674127989-1jpeqsa92</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Según la tradición seguida por la Ilíada, el ejército griego pasó directamente de Áulide a Troya; mas otras leyendas posteriores se refieren a una primera tentativa que terminó en fracaso. La primera vez que la flota salió de Áulide para atacar a Troya, se cometió un error de rumbo, y, en vez de desembarcar en Tróade, los griegos abordaron mucho más al Sur, en Misia. Creyendo encontrarse en Tróade, se dispusieron a devastar el país; pero Télefo, hijo de Heracles y rey de aquellas tierras, les salió al encuentro, trabándose una batalla en el curso de la cual Aquiles hirió a Télefo de una lanzada. Al darse cuenta de su equivocación, los griegos reembarcaron para dirigirse a Troya. Pero no debían de llegar a ella, pues una tempestad dispersó la flota, y cada contingente fuer a parar a su propia tierra. Aquiles, en particular fue arrojado a Esciro, junto a su esposa e hijo. Los griegos volvieron a congregarse, esta vez en Argos, donde Télefo, aconsejado por el oráculo de Delfos, acudió a pedir a Aquiles le curase la herida que le había causado, porque, decía el oráculo, sólo la lanza de Aquiles podía sanar las heridas que había producido.</span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775674127989-1jpeqsa92","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">Según la tradición seguida por la Ilíada, el ejército griego pasó directamente de Áulide a Troya; mas otras leyendas posteriores se refieren a una primera tentativa que terminó en fracaso. La primera vez que la flota salió de Áulide para atacar a Troya, se cometió un error de rumbo, y, en vez de desembarcar en Tróade, los griegos abordaron mucho más al Sur, en Misia. Creyendo encontrarse en Tróade, se dispusieron a devastar el país; pero Télefo, hijo de Heracles y rey de aquellas tierras, les salió al encuentro, trabándose una batalla en el curso de la cual Aquiles hirió a Télefo de una lanzada. Al darse cuenta de su equivocación, los griegos reembarcaron para dirigirse a Troya. Pero no debían de llegar a ella, pues una tempestad dispersó la flota, y cada contingente fuer a parar a su propia tierra. Aquiles, en particular fue arrojado a Esciro, junto a su esposa e hijo. Los griegos volvieron a congregarse, esta vez en Argos, donde Télefo, aconsejado por el oráculo de Delfos, acudió a pedir a Aquiles le curase la herida que le había causado, porque, decía el oráculo, sólo la lanza de Aquiles podía sanar las heridas que había producido.</span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo62x9qm-gzrcsj1r1</odePageId>
+  <odeParentPageId>page-mo62x9qk-m7tjzoue9</odeParentPageId>
+  <pageName>Segunda expedición</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Segunda expedición</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Segunda expedición</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo62x9qm-gzrcsj1r1</odePageId>
+      <odeBlockId>block-1775891369984-jgiiu8g8o</odeBlockId>
+      <blockName>Segunda expedición</blockName>
+      <iconName>stop</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo62x9qm-gzrcsj1r1</odePageId>
+          <odeBlockId>block-1775891369984-jgiiu8g8o</odeBlockId>
+          <odeIdeviceId>idevice-1775891369982-zx6t7d5ks</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Desde Argos, la flota griega se trasladó  a Áulide, donde quedó inmovilizada por una calma chicha, enviada, según Calcante, por la diosa Ártemis, la cual exigía el sacrificio de la hija de Agamenón, Ifigenia. El padre se avino al sacrificio, y, para atraer a su hija a Áulide sin despertar sus sospechas ni las de su madre (Clitemnestra), ideó como pretexto de su demanda el deseo de prometer a la doncella con Aquiles. Éste no estaba al corriente del ardid del rey; cuando lo supo, la joven estaba ya en Áulide, y era demasiado tarde para actuar. Trató de oponerse al sacrificio, pero los soldados, amotinados contra él, lo habrían lapidado. Tuvo que resignarse a lo inevitable. Parece que fueron sobre todo los trágicos los que desarrollaron este episodio. Entretanto, llegan los vientos propicios, y el ejército, al mando de Télefo, aborda a la isla de Ténedos. Allí, en un banquete, explota la primera riña entre Aquiles y Agamenón. En Ténedos fue también donde Aquiles dio muerte a un hijo de Apolo, Tenes, cuya hermana trataba de raptar. Al darse cuenta, demasiado tarde, de que había cumplido el oráculo contra el cual le previniera su madre, celebró en honor de Tenes magníficos funerales y mató, en castigo de su negligencia, a la esclava encargada de impedir aquel homicidio.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Nueve años permanecen los griegos ante Troya, antes de que se inicien los acontecimientos cuyo relato constituye la <em>Ilíada</em>. Estos nueve años están llenos de gestas, algunas de las cuales conoció ya el poeta autor de aquella obra, mientras otras son de elaboración posterior. La <em>Ilíada</em> cita una serie de operaciones de piratería y bandolerismo realizadas contra las islas y ciudades de Asia Menor, especialmente contra Tebas de Misia, que fue tomada por Aquiles, y cuyo rey, Eetión, padre de Andrómaca, sucumbió a sus manos, así como sus siete hijos. También raptó a la reina. De la misma serie es la operación contra Lirneso, en la que capturó a Briseida, mientras Agamenón se apoderaba de Criseida en la acción de Tebas. Junto con Patrocolo, Aquiles intenta una <<razzia>> contra las manadas de bueyes que Eneas apacentaba en el Ida. Entre esos combates preliminares de los nueve primeros años se introdujeron aún otros episodios, particularmente las escaramuzas del desembarco, en el curso de las cuales los troyanos, victoriosos al principio, fueron puestos en fuga por Aquiles, que mató a Cicno, hijo de Poseidón. Se contaba también que Aquiles, que no figuraba entre los pretendientes de Helena antes de haber sido elegido Menelao por esposo, sintió curiosidad por verla, y que Afrodita y Tetis les proporcionaron una entrevista en un lugar apartado. Mas no parece que nunca se haya tratado de presentar a Aquiles como enamorado de Helena.</span><razzia> </razzia></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Con el décimo año de guerra empiezan las narraciones propiamente homéricas, así como la riña por causa de Briseida. Una epidemia diezmaba las filas de los griegos; Calcante revela que la plaga se debe a la ira de Apolo, quien la ha enviado a petición de su sacerdote Crises, cuya hija Criseida fue raptada y atribuida a Agamenón como parte del botín de Tebas. Aquiles convoca una asamblea de los jefes y obliga a Agamenón a restituir la doncella. Pero el rey, en compensación, exige que se le entregue a Briseida, que en el reparto había correspondido a Aquiles. Éste se retira a su tienda, negándose a tomar parte en la lucha contra los troyanos mientras se le dispute la propiedad de la joven. Cuando los heraldos se presentan a reclamarla, él la entrega, protestando solemnemente contra aquel acto que considera injusto. Luego, dirigiéndose a la orilla del mar, invoca a Tetis, la cual le aconseja que deje que los troyanos ataquen y lleguen hasta las naves, al objeto de hacer indispensable su presencia, pues él sólo -bien lo sabe la diosa- inspira al enemigo el terror suficiente para impedirle que acometa a los griegos con eficacia. Tetis, volviéndose al cielo, se dirige al encuentro de Zeus y le pide que conceda la victoria a los troyanos mientras Aquiles continúe al margen de la lucha. Zeus consiente en ello, y durante varios días se suceden las derrotas de los griegos. En vano Agamenón envía un embajador a Aquiles para aplacarlo, prometiéndole a Briseida y un magnífico rescate, así como veinte de las mujeres más hermosas de Troya, y auna de sus hijas en matrimonio. Aquiles se mantiene inflexible. La lucha se acerca al campamento, mientras él la contempla desde el puente de su nave. Al fin Patroclo, no pudiendo resistir, pide a Aquiles permiso para acudir en auxilio de los griegos, cuyos barcos van a ser incendiados. Aquiles se aviene a prestarle su armadura. Muy pronto, empero, tras algunos éxitos que sólo duran mientras los troyanos lo toman por Aquiles, Patroclo sucumbe bajo los golpes de Héctor. Su amigo es presa de un inmenso dolor. Tetis, oye sus lamentos y se le presenta, prometiéndole una nueva armadura en sustitución de la que Héctor acaba de conquistar sobre el cadáver de Patroclo. Sin armas, aparece Aquiles, cuya voz ahuyenta a los troyanos, que en torno al cuerpo de Patroclo luchan contra los griegos por la posesión del cadáver.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">A la mañana siguiente, Aquiles propone a Agamenón olvidar sus diferencias. Está presto a combatir a su lado. A su vez, Agamenón le pide perdón y le restituye a Briseida, a la que ha respetado. Y muy pronto Aquiles vuelve a la lucha, aunque no antes de que su caballo Janto (el Alazán), que por un momento ha recibido milagrosamente los dones de palabra y de profecía, le haya predicho su próxima muerte. Aquiles, despreciando la advertencia, se adelanta al combate, y los troyanos emprenden la fuga; sólo Eneas, inspirado por Apolo, quiere resistir. La lanza de Aquiles atraviesa el escudo de su adversario. Éste se dispone a arrojar una enorme piedra, cuando Posidón los aparta a ambos del peligro envolviéndolos en una nube. Varias veces Héctor intenta también atacar a Aquiles, pero en vano. Los dioses se oponen. Los hados no permiten que de momento se enfrenten ambos héroes. Aquiles prosigue su avance hacia Troya. Al vadear el Escamandro, captura a veinte jóvenes troyanos y los destina a ser sacrificados sobre la tumba de Patroclo. El dios del río intenta detener la carnicería y dar muerte a Aquiles, cuyas víctimas obstruyen su lecho. Hinchando su caudal, se desborda y persigue al héroe; pero Hefesto obliga al dios a volver a su cauce. Aquiles sigue atacando en dirección a las puertas, a fin de cortar la retirada a los troyano, pero es desviado de su ruta por Apolo, quien lo atrae con un engaño. Al volver a Troya es ya demasiado tarde; sólo Héctor se halla ante las puertas Esceas. Pero, en el momento de entrar en combate, al ver avanzar a Aquiles, el troyano siente miedo. Dando tres veces la vuelta a la ciudad, Aquiles se lanza a una caza del hombre, que no termina hasta que Zeus, alzando la balanza del Destino, pesa la suerte de Aquiles contra la de Héctor. El platillo de éste se inclina hacia el Hades. Entonces Apolo abandona a Héctor. Entra en escena Atenea e inspira al troyano el deseo fatal de hacer frente a su enemigo. Para ello adopta la figura de Deífobo, hermano del héroe. Héctor cree que éste acude en su ayuda. Desengañado muy pronto, muerte, prediciendo a Aquiles que tampoco su hora está lejana. Al expirar, pide a su enemigo que entregue su cadáver a Príamo. Aquiles se niega y lo arrastra atado a su carro tras de perforarle los talones y atarlos con una correa. Luego regresa al campamento, y se celebran los funerales de Patroclo.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Todos los días, Aquiles arrastra alrededor de Troya el cuerpo de su enemigo, el que le arrebató a su llorado amigo Patroclo. Al cabo de doce días, Tetis, por encargo de Zeus, comunica a Aquiles que los dioses se sienten indignados por su falta de respeto a los muertos. Príamo, que acude en embajada a reclamarle el cadáver de Héctor, es bien recibido por Aquiles, el cual le devuelve a su hijo a cambio de un cuantioso rescate. Tal es el relato de la <em>Ilíada</em>.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">La <em>Odisea</em> nos presenta a Aquiles en el reino de los muertos, donde recorre a grandes zancadas la pradera de asfódelos. En su torno se apiñan los héroes, sus amigos de la guerra: Áyax, hijo de Telamón, Antíloco, Patroclo, Agamenón. Éste es quien narra a Ulises la muerte de Aquiles, aunque no dice quién fue el autor. Extiéndese principalmente en el relato de los juegos fúnebres que acompañaron sus funerales y la riña que surgió de ellos, motivada por la atribución de las armas del héroe.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Completan este ciclo las narraciones posteriores a los poemas homéricos. Viene primero la lucha con la reina de las amazonas, Pentesilea. Esta reina acudió en socorro de Troya, donde llegó en el momento de celebrarse los funerales de Héctor. Comenzó rechazando a los griegos hasta su campamento, pero después Aquiles la hirió mortalmente y, antes de que ella expirara, le descubrió el rostro. Ante tanta belleza, el héroe sintióse sobrecogido de dolor. Su pena fue tan manifiesta -Aquiles era incapaz de disimular sus sentimientos-, que Tersites se burló de él por enamorarse de una muerta. Aquiles lo mató de un puñetazo.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Relatábase leugo la lucha contra el hijo de la Aurora, Memnón, en presencia de las dos madres -Eos, de Memnón, y Tetis, de Aquiles-. Finalmente, su amor por Políxena, una de las hijas de Príamo. Habiéndola visto en ocasión del rescate del cuerpo de Héctor, Aquiles se prendó de ella hasta el extremo de prometer a Príamo que, traicionando a los griegos, se pondría de su parte si el rey consentía en otorgarle a la doncella en matrimonio. Príamo se aviene a ello; el pacto debe sellarse en el templo de Apolo Timbreo, que se levanta a poca distancia de las puertas de Troya. Aquiles acude sin armas, y allí fue donde Paris, oculto detrás de la estatua del dios, lo mató. Entonces los troyanos, apoderándose del cadáver, exigieron por él el mismo rescate que habían pagado por el cuerpo de Héctor. Sin embargo, esta romántica versión del fin del héroe parece tardía. Otros autores cuentan que Aquiles halló la muerte combatiendo, cuando, una vez más, acababa de rechazar a los troyanos hasta los muros de su ciudad. Apareciósele Apolo y le ordenó retirarse; al no obedecer él, lo había matado de un flechazo. A veces el arquero que dispara la flecha es Paris, pero Apolo dirige el proyectil al único punto vulnerable del cuerpo del héroe: el talón.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">En torno a su cuerpo se produjo una lucha tan fiera como la que había seguido a la muerte de Patroclo. Finalmente, Áyax y Ulises lograron conducirlo al campamento, manteniendo al enemigo a distancia. Los funerales fueron celebrados por Tetis y las Musas, o las Ninfas; Atenea ungió el cuerpo con ambrosía para evitar su putrefacción. </span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Después que los griegos le hubieron erigido una sepultura a la orilla del mar, dícese que Tetis se llevó el cuerpo a la desembocadura del Danubio, a la Isla Blanca, donde Aquiles sigue viviendo una existencia misteriosa. Los marinos que pasaban por las cercanías oían durante el día un continuo crujido de armas, y, por la noche, el ruido del chocar de copas y los cantos de un banquete eterno. Dícese también que, en los Campos Elíseos, Aquiles casó con Medea, o con Ifigenia, Helena o Políxena, y que, antes de la partida de los griegos, tomada ya Troya, una voz salida de la tumba de Aquiles había pedido que sacrificasen a Políxena en memoria del héroe.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">El recuerdo de Aquiles quedó muy vivo en la imaginación popular de los griegos, y su culto se difundió por las islas y por el continente asiático, teatro de sus hazañas.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">El retrato homérico de Aquiles es el de un joven de gran belleza: cabello rubio, ojos centelleantes y poderosa voz. Desconocedor del miedo, su mayor pasión es la lucha. Es violento y ama la gloria por encima de todo. Pero su carácter tiene facetas más dulces, casi tiernas. Músico, sabe aquietar las preocupaciones con la lira y el canto. Quiere a su amigo Patroclo y a Briseida, con la que lleva una existencia de amor correspondido. Cruel cuando manda ejecutar a los prisioneros troyanos y exige, desde ultratumba, que sacrifiquen a Políxena sobre su sepultura, es hospitalario y llora con Príamo al presentarse éste a reclamarle el cuerpo de su hijo. En los Infiernos se alegra al saber que su hijo Neoptólemo es valeroso. Venera a sus padres, confía en su madre y, cuando conoce la voluntad de los dioses, no demora su ejecución. A pesar de todos estos rasgos humanos, los filósofos helenísticos, y particularmente los estoicos, han considerado a Aquiles como el prototipo del hombre violento, esclavo de sus pasiones, y se han complacido en contraponerlo a Ulises, el hombre prudente por excelencia. Ya es sabido también el culto que Alejandro tributó a Aquiles, a quien tomó como modelo. Ambos murieron jóvenes.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Aquiles ha inspirado numerosísimas obras literarias de la Antigüedad clásica, desde la Ilíada a la Aquileida, de Estacio. Figura en varias tragedias, especialmente en la Ifigenia en Áulide, de Eurípides.</span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775891369982-zx6t7d5ks","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">Desde Argos, la flota griega se trasladó  a Áulide, donde quedó inmovilizada por una calma chicha, enviada, según Calcante, por la diosa Ártemis, la cual exigía el sacrificio de la hija de Agamenón, Ifigenia. El padre se avino al sacrificio, y, para atraer a su hija a Áulide sin despertar sus sospechas ni las de su madre (Clitemnestra), ideó como pretexto de su demanda el deseo de prometer a la doncella con Aquiles. Éste no estaba al corriente del ardid del rey; cuando lo supo, la joven estaba ya en Áulide, y era demasiado tarde para actuar. Trató de oponerse al sacrificio, pero los soldados, amotinados contra él, lo habrían lapidado. Tuvo que resignarse a lo inevitable. Parece que fueron sobre todo los trágicos los que desarrollaron este episodio. Entretanto, llegan los vientos propicios, y el ejército, al mando de Télefo, aborda a la isla de Ténedos. Allí, en un banquete, explota la primera riña entre Aquiles y Agamenón. En Ténedos fue también donde Aquiles dio muerte a un hijo de Apolo, Tenes, cuya hermana trataba de raptar. Al darse cuenta, demasiado tarde, de que había cumplido el oráculo contra el cual le previniera su madre, celebró en honor de Tenes magníficos funerales y mató, en castigo de su negligencia, a la esclava encargada de impedir aquel homicidio.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">Nueve años permanecen los griegos ante Troya, antes de que se inicien los acontecimientos cuyo relato constituye la <em>Ilíada</em>. Estos nueve años están llenos de gestas, algunas de las cuales conoció ya el poeta autor de aquella obra, mientras otras son de elaboración posterior. La <em>Ilíada</em> cita una serie de operaciones de piratería y bandolerismo realizadas contra las islas y ciudades de Asia Menor, especialmente contra Tebas de Misia, que fue tomada por Aquiles, y cuyo rey, Eetión, padre de Andrómaca, sucumbió a sus manos, así como sus siete hijos. También raptó a la reina. De la misma serie es la operación contra Lirneso, en la que capturó a Briseida, mientras Agamenón se apoderaba de Criseida en la acción de Tebas. Junto con Patrocolo, Aquiles intenta una <<razzia>> contra las manadas de bueyes que Eneas apacentaba en el Ida. Entre esos combates preliminares de los nueve primeros años se introdujeron aún otros episodios, particularmente las escaramuzas del desembarco, en el curso de las cuales los troyanos, victoriosos al principio, fueron puestos en fuga por Aquiles, que mató a Cicno, hijo de Poseidón. Se contaba también que Aquiles, que no figuraba entre los pretendientes de Helena antes de haber sido elegido Menelao por esposo, sintió curiosidad por verla, y que Afrodita y Tetis les proporcionaron una entrevista en un lugar apartado. Mas no parece que nunca se haya tratado de presentar a Aquiles como enamorado de Helena.</span><razzia> </razzia></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">Con el décimo año de guerra empiezan las narraciones propiamente homéricas, así como la riña por causa de Briseida. Una epidemia diezmaba las filas de los griegos; Calcante revela que la plaga se debe a la ira de Apolo, quien la ha enviado a petición de su sacerdote Crises, cuya hija Criseida fue raptada y atribuida a Agamenón como parte del botín de Tebas. Aquiles convoca una asamblea de los jefes y obliga a Agamenón a restituir la doncella. Pero el rey, en compensación, exige que se le entregue a Briseida, que en el reparto había correspondido a Aquiles. Éste se retira a su tienda, negándose a tomar parte en la lucha contra los troyanos mientras se le dispute la propiedad de la joven. Cuando los heraldos se presentan a reclamarla, él la entrega, protestando solemnemente contra aquel acto que considera injusto. Luego, dirigiéndose a la orilla del mar, invoca a Tetis, la cual le aconseja que deje que los troyanos ataquen y lleguen hasta las naves, al objeto de hacer indispensable su presencia, pues él sólo -bien lo sabe la diosa- inspira al enemigo el terror suficiente para impedirle que acometa a los griegos con eficacia. Tetis, volviéndose al cielo, se dirige al encuentro de Zeus y le pide que conceda la victoria a los troyanos mientras Aquiles continúe al margen de la lucha. Zeus consiente en ello, y durante varios días se suceden las derrotas de los griegos. En vano Agamenón envía un embajador a Aquiles para aplacarlo, prometiéndole a Briseida y un magnífico rescate, así como veinte de las mujeres más hermosas de Troya, y auna de sus hijas en matrimonio. Aquiles se mantiene inflexible. La lucha se acerca al campamento, mientras él la contempla desde el puente de su nave. Al fin Patroclo, no pudiendo resistir, pide a Aquiles permiso para acudir en auxilio de los griegos, cuyos barcos van a ser incendiados. Aquiles se aviene a prestarle su armadura. Muy pronto, empero, tras algunos éxitos que sólo duran mientras los troyanos lo toman por Aquiles, Patroclo sucumbe bajo los golpes de Héctor. Su amigo es presa de un inmenso dolor. Tetis, oye sus lamentos y se le presenta, prometiéndole una nueva armadura en sustitución de la que Héctor acaba de conquistar sobre el cadáver de Patroclo. Sin armas, aparece Aquiles, cuya voz ahuyenta a los troyanos, que en torno al cuerpo de Patroclo luchan contra los griegos por la posesión del cadáver.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">A la mañana siguiente, Aquiles propone a Agamenón olvidar sus diferencias. Está presto a combatir a su lado. A su vez, Agamenón le pide perdón y le restituye a Briseida, a la que ha respetado. Y muy pronto Aquiles vuelve a la lucha, aunque no antes de que su caballo Janto (el Alazán), que por un momento ha recibido milagrosamente los dones de palabra y de profecía, le haya predicho su próxima muerte. Aquiles, despreciando la advertencia, se adelanta al combate, y los troyanos emprenden la fuga; sólo Eneas, inspirado por Apolo, quiere resistir. La lanza de Aquiles atraviesa el escudo de su adversario. Éste se dispone a arrojar una enorme piedra, cuando Posidón los aparta a ambos del peligro envolviéndolos en una nube. Varias veces Héctor intenta también atacar a Aquiles, pero en vano. Los dioses se oponen. Los hados no permiten que de momento se enfrenten ambos héroes. Aquiles prosigue su avance hacia Troya. Al vadear el Escamandro, captura a veinte jóvenes troyanos y los destina a ser sacrificados sobre la tumba de Patroclo. El dios del río intenta detener la carnicería y dar muerte a Aquiles, cuyas víctimas obstruyen su lecho. Hinchando su caudal, se desborda y persigue al héroe; pero Hefesto obliga al dios a volver a su cauce. Aquiles sigue atacando en dirección a las puertas, a fin de cortar la retirada a los troyano, pero es desviado de su ruta por Apolo, quien lo atrae con un engaño. Al volver a Troya es ya demasiado tarde; sólo Héctor se halla ante las puertas Esceas. Pero, en el momento de entrar en combate, al ver avanzar a Aquiles, el troyano siente miedo. Dando tres veces la vuelta a la ciudad, Aquiles se lanza a una caza del hombre, que no termina hasta que Zeus, alzando la balanza del Destino, pesa la suerte de Aquiles contra la de Héctor. El platillo de éste se inclina hacia el Hades. Entonces Apolo abandona a Héctor. Entra en escena Atenea e inspira al troyano el deseo fatal de hacer frente a su enemigo. Para ello adopta la figura de Deífobo, hermano del héroe. Héctor cree que éste acude en su ayuda. Desengañado muy pronto, muerte, prediciendo a Aquiles que tampoco su hora está lejana. Al expirar, pide a su enemigo que entregue su cadáver a Príamo. Aquiles se niega y lo arrastra atado a su carro tras de perforarle los talones y atarlos con una correa. Luego regresa al campamento, y se celebran los funerales de Patroclo.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">Todos los días, Aquiles arrastra alrededor de Troya el cuerpo de su enemigo, el que le arrebató a su llorado amigo Patroclo. Al cabo de doce días, Tetis, por encargo de Zeus, comunica a Aquiles que los dioses se sienten indignados por su falta de respeto a los muertos. Príamo, que acude en embajada a reclamarle el cadáver de Héctor, es bien recibido por Aquiles, el cual le devuelve a su hijo a cambio de un cuantioso rescate. Tal es el relato de la <em>Ilíada</em>.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">La <em>Odisea</em> nos presenta a Aquiles en el reino de los muertos, donde recorre a grandes zancadas la pradera de asfódelos. En su torno se apiñan los héroes, sus amigos de la guerra: Áyax, hijo de Telamón, Antíloco, Patroclo, Agamenón. Éste es quien narra a Ulises la muerte de Aquiles, aunque no dice quién fue el autor. Extiéndese principalmente en el relato de los juegos fúnebres que acompañaron sus funerales y la riña que surgió de ellos, motivada por la atribución de las armas del héroe.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">Completan este ciclo las narraciones posteriores a los poemas homéricos. Viene primero la lucha con la reina de las amazonas, Pentesilea. Esta reina acudió en socorro de Troya, donde llegó en el momento de celebrarse los funerales de Héctor. Comenzó rechazando a los griegos hasta su campamento, pero después Aquiles la hirió mortalmente y, antes de que ella expirara, le descubrió el rostro. Ante tanta belleza, el héroe sintióse sobrecogido de dolor. Su pena fue tan manifiesta -Aquiles era incapaz de disimular sus sentimientos-, que Tersites se burló de él por enamorarse de una muerta. Aquiles lo mató de un puñetazo.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">Relatábase leugo la lucha contra el hijo de la Aurora, Memnón, en presencia de las dos madres -Eos, de Memnón, y Tetis, de Aquiles-. Finalmente, su amor por Políxena, una de las hijas de Príamo. Habiéndola visto en ocasión del rescate del cuerpo de Héctor, Aquiles se prendó de ella hasta el extremo de prometer a Príamo que, traicionando a los griegos, se pondría de su parte si el rey consentía en otorgarle a la doncella en matrimonio. Príamo se aviene a ello; el pacto debe sellarse en el templo de Apolo Timbreo, que se levanta a poca distancia de las puertas de Troya. Aquiles acude sin armas, y allí fue donde Paris, oculto detrás de la estatua del dios, lo mató. Entonces los troyanos, apoderándose del cadáver, exigieron por él el mismo rescate que habían pagado por el cuerpo de Héctor. Sin embargo, esta romántica versión del fin del héroe parece tardía. Otros autores cuentan que Aquiles halló la muerte combatiendo, cuando, una vez más, acababa de rechazar a los troyanos hasta los muros de su ciudad. Apareciósele Apolo y le ordenó retirarse; al no obedecer él, lo había matado de un flechazo. A veces el arquero que dispara la flecha es Paris, pero Apolo dirige el proyectil al único punto vulnerable del cuerpo del héroe: el talón.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">En torno a su cuerpo se produjo una lucha tan fiera como la que había seguido a la muerte de Patroclo. Finalmente, Áyax y Ulises lograron conducirlo al campamento, manteniendo al enemigo a distancia. Los funerales fueron celebrados por Tetis y las Musas, o las Ninfas; Atenea ungió el cuerpo con ambrosía para evitar su putrefacción. </span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">Después que los griegos le hubieron erigido una sepultura a la orilla del mar, dícese que Tetis se llevó el cuerpo a la desembocadura del Danubio, a la Isla Blanca, donde Aquiles sigue viviendo una existencia misteriosa. Los marinos que pasaban por las cercanías oían durante el día un continuo crujido de armas, y, por la noche, el ruido del chocar de copas y los cantos de un banquete eterno. Dícese también que, en los Campos Elíseos, Aquiles casó con Medea, o con Ifigenia, Helena o Políxena, y que, antes de la partida de los griegos, tomada ya Troya, una voz salida de la tumba de Aquiles había pedido que sacrificasen a Políxena en memoria del héroe.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">El recuerdo de Aquiles quedó muy vivo en la imaginación popular de los griegos, y su culto se difundió por las islas y por el continente asiático, teatro de sus hazañas.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">El retrato homérico de Aquiles es el de un joven de gran belleza: cabello rubio, ojos centelleantes y poderosa voz. Desconocedor del miedo, su mayor pasión es la lucha. Es violento y ama la gloria por encima de todo. Pero su carácter tiene facetas más dulces, casi tiernas. Músico, sabe aquietar las preocupaciones con la lira y el canto. Quiere a su amigo Patroclo y a Briseida, con la que lleva una existencia de amor correspondido. Cruel cuando manda ejecutar a los prisioneros troyanos y exige, desde ultratumba, que sacrifiquen a Políxena sobre su sepultura, es hospitalario y llora con Príamo al presentarse éste a reclamarle el cuerpo de su hijo. En los Infiernos se alegra al saber que su hijo Neoptólemo es valeroso. Venera a sus padres, confía en su madre y, cuando conoce la voluntad de los dioses, no demora su ejecución. A pesar de todos estos rasgos humanos, los filósofos helenísticos, y particularmente los estoicos, han considerado a Aquiles como el prototipo del hombre violento, esclavo de sus pasiones, y se han complacido en contraponerlo a Ulises, el hombre prudente por excelencia. Ya es sabido también el culto que Alejandro tributó a Aquiles, a quien tomó como modelo. Ambos murieron jóvenes.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt; font-family: verdana, geneva, sans-serif;\">Aquiles ha inspirado numerosísimas obras literarias de la Antigüedad clásica, desde la Ilíada a la Aquileida, de Estacio. Figura en varias tragedias, especialmente en la Ifigenia en Áulide, de Eurípides.</span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo62x9qn-mi2lbq59y</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Práctica</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Práctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Práctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo62x9qn-mi2lbq59y</odePageId>
+      <odeBlockId>block-1776024102147-d3mjy621r</odeBlockId>
+      <blockName>Buscar palabras</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo62x9qn-mi2lbq59y</odePageId>
+          <odeBlockId>block-1776024102147-d3mjy621r</odeBlockId>
+          <odeIdeviceId>idevice-1776024102145-ylksuv8un</odeIdeviceId>
+          <odeIdeviceTypeName>word-search</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="sopa-IDevice">
+        <div class="game-evaluation-ids js-hidden" data-id="idevice-1776024102145-ylksuv8un" data-evaluationb="false" data-evaluationid="86fe88e2-0df8-4398-ad51-5910b9400dfa"></div>
+                <div class="sopa-version js-hidden">2</div>
+                 <div class="sopa-instructions"><p>Hallar las palabras ocultas.</p></div>
+                <div class="sopa-feedback-game"></div>              
+                <div class="sopa-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C1%FD%E2%F3%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%DA%F3%FE%FE%F3%E0%B2%FE%F3%E1%B2%E2%F3%FE%F3%F0%E0%F3%E1%B2%FD%F1%E7%FE%E6%F3%E1%BC%AE%BD%E2%AC%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E5%FD%E0%F6%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%E5%FD%E0%F6%B0%A8%B0%D7%E1%E6%FB%F5%FB%F3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DE%F3%F5%E7%FC%F3%B2%F7%FC%B2%E3%E7%F7%B2%D3%E3%E7%FB%FE%F7%E1%B2%F4%E7%F7%B2%F0%F3c%F3%F6%FD%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%A3%A2%A2%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C6%F7%E6%FB%E1%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DF%F3%F6%E0%F7%B2%F6%F7%B2%D3%E3%E7%FB%FE%F7%E1%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%A3%A2%A2%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C2%FD%E1%F7%FB%F6a%FC%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D6%FB%FD%E1%B2%F1%F3%E1%F3%F6%FD%B2%F1%FD%FC%B2%FE%F3%B2%E6%7F%F3%B2%F6%F7%B2%D3%E3%E7%FB%FE%F7%E1%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%A3%A2%A2%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A3%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%A3%A2%A2%BE%B0%E6%FB%FF%F7%B0%A8%A2%BE%B0%F6%FB%F3%F5%FD%FC%F3%FE%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%E0%F7%E4%F7%E0%E1%F7%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%E1%FA%FD%E5%C0%F7%E1%FD%FE%E4%F7%B0%A8%E6%E0%E7%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%AA%A4%F4%F7%AA%AA%F7%A0%BF%A2%F6%F4%AA%BF%A6%A1%AB%AA%BF%F3%F6%A7%A3%BF%A7%AB%A3%A2%F0%AB%A6%A2%A2%F6%F4%F3%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%A4%A2%A0%A6%A3%A2%A0%A3%A6%A7%BF%EB%FE%F9%E1%E7%E4%AA%E7%FC%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%B2%E1%FB%FC%B2%FB%FFs%F5%F7%FC%F7%E1%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%DC%F7%F1%F7%E1%FB%E6%F3%E1%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B2%E2%F3%E0%F3%B2%FD%F0%E6%F7%FC%F7%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%E1%B0%A8%B0%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%C5%FD%E0%F6%E1%D4%FB%FC%F6%B0%A8%B0%DA%F3%E1%B2%F7%FC%F1%FD%FC%E6%E0%F3%F6%FD%B2%E6%FD%F6%F3%E1%B2%FE%F3%E1%B2%E2%F3%FE%F3%F0%E0%F3%E1%BC%B2%C6%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F7%E1%B2%B7%E1%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%DB%FC%FB%F1%FB%F3%B2%F7%FE%B2%F8%E7%F7%F5%FD%BC%BC%BC%B0%BE%B0%FF%F5%E1%D5%F3%FF%F7%C1%E6%F3%E0%E6%B0%A8%B0%D7%FE%B2%F8%E7%F7%F5%FD%B2%EB%F3%B2%FA%F3%B2%F1%FD%FF%F7%FC%E8%F3%F6%FD%BC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%D7%FC%F6%C6%FB%FF%F7%B0%A8%B0%D3%F1%F3%F0a%B2%F7%FE%B2%E6%FB%F7%FF%E2%FD%B2%F6%F7%B2%F8%E7%F7%F5%FD%BC%B2%C6%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F7%E1%B2%B7%E1%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%B0%A8%B0%D4%FB%FC%F3%FE%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%DF%B0%A8%B0%DA%F3%E1%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%FD%B2%F7%FE%B2%F8%E7%F7%F5%FD%BC%B2%C6%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F7%E1%B2%B7%E1%BC%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%DF%F3%FC%EB%C5%FD%E0%F6%B0%A8%B0%DB%FC%E6%F7%FC%E6%F3%B2%F1%FD%FC%B2%FF%F7%FC%FD%E1%B2%E2%F3%FE%F3%F0%E0%F3%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D0%E7%E1%F1%F3%E0%B2%E2%F3%FE%F3%F0%E0%F3%E1%B0%EF%EF</div>
+                
+                
+                
+                <div class="sopa-bns js-hidden">Su navegador no es compatible con esta herramienta.</div>
+                </div> ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo62x9qn-mi2lbq59y</odePageId>
+      <odeBlockId>block-1776108593132-kpbtbmpg0</odeBlockId>
+      <blockName>Ordena</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo62x9qn-mi2lbq59y</odePageId>
+          <odeBlockId>block-1776108593132-kpbtbmpg0</odeBlockId>
+          <odeIdeviceId>idevice-1776108593129-hatt0t6lv</odeIdeviceId>
+          <odeIdeviceTypeName>sort</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="ordena-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1776108593129-hatt0t6lv" data-evaluationb="false" data-evaluationid="02d9b31c-fbee-4770-8683-cebd69c33605"></div><div class="ordena-feedback-game"></div><div class="ordena-instructions"><p>Arrastra cada carta hasta su posición correcta</p></div><div class="ordena-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%DD%E0%F6%F7%FC%F3%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%D3%E0%E0%F3%E1%E6%E0%F3%B2%F1%F3%F6%F3%B2%F1%F3%E0%E6%F3%B2%FA%F3%E1%E6%F3%B2%E1%E7%B2%E2%FD%E1%FB%F1%FBa%FC%B2%F1%FD%E0%E0%F7%F1%E6%F3%AE%BD%E2%AC%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E2%FA%E0%F3%E1%F7%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%F1%F3%E0%F6%E1%B0%A8%C9%E9%B0%FB%F6%B0%A8%AA%AB%A5%A5%A1%AA%AB%A7%AB%A6%A3%A6%BE%B0%E6%EB%E2%F7%B0%A8%A0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%B0%BE%B0%F1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%F0%F3%F1%F9%F1%FD%FE%FD%E0%B0%A8%B0%B1%F4%F4%F4%F4%F4%F4%B0%EF%CF%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E2%FA%E0%F3%E1%F7%B0%A8%B0%D7%FE%B2%C2%7B%FE%FB%F6%F3%B2%F7%E1%B2%D3%E3%E7%FB%FE%F7%E1%B2%EB%B2%E1%FD%F0%E0%FB%FC%FD%B2%F6%F7%B2%C2%FD%E1%F7%FB%F6a%FC%BC%B0%BE%B0%F3%E7%F6%FB%FD%D6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%DA%FB%E6%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%F1%E7%E1%E6%FD%FF%DF%F7%E1%E1%F3%F5%F7%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%A3%A2%A2%BE%B0%E6%FB%FF%F7%C1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A1%BE%B0%E6%FB%FF%F7%B0%A8%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A3%BC%A7%BE%B0%FF%F3%EA%C5%FB%F6%E6%FA%B0%A8%E6%E0%E7%F7%BE%B0%F1%F3%E0%F6%DA%F7%FB%F5%FA%E6%B0%A8%A0%A2%A2%BE%B0%E1%E6%F3%E0%E6%D3%E7%E6%FD%FF%F3%E6%FB%F1%F3%FE%FE%EB%B0%A8%F4%F3%FE%E1%F7%BE%B0%FD%E0%F6%F7%E0%F7%F6%D1%FD%FE%E7%FF%FC%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F5%F3%FF%F7%D1%FD%FE%E7%FF%FC%E1%B0%A8%A2%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%A2%A0%F6%AB%F0%A1%A3%F1%BF%F4%F0%F7%F7%BF%A6%A5%A5%A2%BF%AA%A4%AA%A1%BF%F1%F7%F0%F6%A4%AB%F1%A1%A1%A4%A2%A7%B0%BE%B0%E5%FD%E0%F6%D0%FD%E0%F6%F7%E0%B0%A8%E6%E0%E7%F7%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%A4%A3%A2%AA%A7%AB%A1%A3%A0%AB%BF%FA%F3%E6%E6%A2%E6%A4%FE%E4%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C1%E7%F0%FF%FB%E6%B0%A8%B0%D7%FC%E4%FB%F3%E0%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%D3%F5%F3%FB%FC%B0%A8%B0%D8%E7%F5%F3%E0%B2%FD%E6%E0%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DE%FB%E4%F7%B0%A8%B0%C4%FB%F6%F3%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%B2%E1%FB%FC%B2%FB%FFs%F5%F7%FC%F7%E1%B0%BE%B0%FF%E1%F5%D1%FD%FD%FE%B0%A8%B03%D0%FB%F7%FC%B3%B0%BE%B0%FF%E1%F5%DE%FD%E1%F7%C6%B0%A8%B0%DA%F3%B2%E2%F7%E0%F6%FB%F6%FD%B2%A1%A1%A2%B2%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%DC%F7%F1%F7%E1%FB%E6%F3%E1%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B2%E2%F3%E0%F3%B2%FD%F0%E6%F7%FC%F7%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B2%F3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%DD%E4%F7%E0%B0%A8%B0%C6%E7%B2%E6%FB%F7%FF%E2%FD%B2%FA%F3%B2%F4%FB%FC%F3%FE%FB%E8%F3%F6%FD%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%B0%BE%B0%FF%E1%F5%D3%FE%FE%D3%E6%E6%F7%FF%E2%E1%B0%A8%B03%DA%F3%E1%B2%F3%F5%FD%E6%F3%F6%FD%B2%E6%FD%F6%FD%E1%B2%FE%FD%E1%B2%FB%FC%E6%F7%FC%E6%FD%E1%B3%B2%C2%E0%E7%F7%F0%F3%B2%F6%F7%B2%FC%E7%F7%E4%FD%B0%BE%B0%FF%F5%E1%D3%FE%FE%C2%FA%E0%F3%E1%F7%E1%B0%A8%B03%DA%F3%E1%B2%FD%E0%F6%F7%FC%F3%F6%FD%B2%E6%FD%F6%F3%E1%B2%FE%F3%E1%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%F7%E1%B3%B0%BE%B0%FF%E1%F5%D3%E6%E6%F7%FF%E2%E6%E1%B0%A8%B0%DB%FC%E6%F7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%DC%E7%FF%F0%F7%E0%E1%D3%E6%E6%F7%FF%E2%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%F7%E1%B2%E2%F7%FC%F6%FB%F7%FC%E6%F7%E1%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%C0%F7%F0%FD%FD%E6%B0%A8%B0%C0%F7%FB%FC%FB%F1%FB%F3%E0%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E4%FB%E6%FB%F7%E1%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%F7%E1%B0%BE%B0%FF%E1%F5%D1%FA%F7%F1%F9%B0%A8%B0%D1%FD%FF%E2%E0%FD%F0%F3%E0%B0%BE%B0%FF%E1%F5%DC%F7%EA%E6%C2%FA%E0%F3%E1%F7%B0%A8%B0%C2%E0a%EA%FB%FF%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B0%BE%B0%FF%E1%F5%D1%FD%FC%E6%FB%FC%E7%F7%B0%A8%B0%D1%FD%FC%E6%FB%FC%E7%F3%E0%B0%BE%B0%FF%E1%F5%C2%FD%E1%FB%E6%FB%FD%FC%E1%B0%A8%B0%C2%FD%E1%FB%F1%FB%FD%FC%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B0%BE%B0%FF%E1%F5%D3%FE%FE%DD%D9%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%C6%FD%F6%FD%B2%F1%FD%E0%E0%F7%F1%E6%FD%B23%D3%B2%E2%FD%E0%B2%FD%E6%E0%F3%B3%B0%BE%B0%FF%E1%F5%D3%F5%F3%FB%FC%B0%A8%B0%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C2%FA%E0%F3%E1%F7%E1%B0%A8%B0%D4%E0%F3%E1%F7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%DD%E0%F6%F7%FC%F3%B0%EF%EF</div><div class="ordena-bns js-hidden">Su navegador no es compatible con esta herramienta.</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo62x9qn-mi2lbq59y</odePageId>
+      <odeBlockId>block-1776280845896-7txb90oqp</odeBlockId>
+      <blockName>Crucigrama</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo62x9qn-mi2lbq59y</odePageId>
+          <odeBlockId>block-1776280845896-7txb90oqp</odeBlockId>
+          <odeIdeviceId>idevice-1776280845892-kao9d4htm</odeIdeviceId>
+          <odeIdeviceTypeName>crossword</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="crucigrama-IDevice">
+       <div class="game-evaluation-ids js-hidden" data-id="idevice-1776280845892-kao9d4htm" data-evaluationb="false" data-evaluationid="77e9d61a-9250-44d0-81b6-f80ce0bc72a5"></div>
+            <div class="crucigrama-version js-hidden">1</div>
+            <div class="crucigrama-feedback-game"></div>
+            <div class="crucigrama-instructions gameQP-instructions"><p>Completa el siguiente crucigrama.</p></div>
+            <div class="crucigrama-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%E0%E7%F1%FB%F5%E0%F3%FF%F3%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%D1%FD%FF%E2%FE%F7%E6%F3%B2%F7%FE%B2%E1%FB%F5%E7%FB%F7%FC%E6%F7%B2%F1%E0%E7%F1%FB%F5%E0%F3%FF%F3%BC%AE%BD%E2%AC%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E5%FD%E0%F6%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%E5%FD%E0%F6%B0%A8%B0%DA%FD%FF%F7%E0%FD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C2%FD%F7%E6%F3%B2%7B%E2%FB%F1%FD%B2%E3%E7%F7%B2%FA%F3%F0%FE%F3%B2%F6%F7%B2%D3%E3%E7%FB%FE%F7%E1%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%DB%FE%7F%F3%F6%F3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DD%F0%E0%F3%B2%E3%E7%F7%B2%E4%F7%E0%E1%F3%B2%E1%FD%F0%E0%F7%B2%FE%F3%B2%F1a%FE%F7%E0%F3%B2%F6%F7%B2%D3%E3%E7%FB%FE%F7%E1%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%FA%F3%E1%D0%F3%F1%F9%B0%A8%E6%E0%E7%F7%BE%B0%E7%E0%FE%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E6%FB%FE%F6%F7%B0%A8%E6%E0%E7%F7%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A0%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%A5%A5%F7%AB%F6%A4%A3%F3%BF%AB%A0%A7%A2%BF%A6%A6%F6%A2%BF%AA%A3%F0%A4%BF%F4%AA%A2%F1%F7%A2%F0%F1%A5%A0%F3%A7%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%A3%A2%A2%B0%BE%B0%F6%FB%F4%F4%FB%F1%E7%FE%E6%EB%B0%A8%B0%A3%A2%A2%B0%BE%B0%E6%FB%FF%F7%B0%A8%B0%A2%B0%BE%B0%F3%E7%E6%FA%FD%E0%D0%F3%F1%F9%DB%FF%F3%F5%F7%B0%A8%B0%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%A4%A0%AA%A2%AA%A6%A7%AA%AB%A0%BF%F9%F3%FD%AB%F6%A6%FA%E6%FF%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%DB%FC%F6%FB%F1%F3%E6%F7%C5%FD%E0%F6%B0%A8%B0%C2%E0%FD%E2%FD%E0%F1%FB%FD%FC%F3%B2%E7%FC%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%FD%B2%F7%EA%E2%E0%F7%E1%FBa%FC%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C0%F7%E3%E7%FB%E0%F7%F6%D3%F1%F1%F7%E1%E1%D9%F7%EB%B0%A8%B0%D7%E1%B2%FC%F7%F1%F7%E1%F3%E0%FB%FD%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%DE%FD%FD%F9%FB%FC%F5%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B2%E3%E7%F7%B2%F7%E1%E6%F3%F0%F3%B2%F0%E7%E1%F1%F3%FC%F6%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%B2%E1%FB%FC%B2%FB%FFs%F5%F7%FC%F7%E1%B0%BE%B0%FF%E1%F5%D1%FD%FD%FE%B0%A8%B03%D0%FB%F7%FC%B3%B0%BE%B0%FF%F5%E1%D3%FE%FE%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B03%D1%FD%FF%E2%FE%F7%E6%F3%F6%F3%E1%B2%FE%F3%E1%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%DC%F7%F1%F7%E1%FB%E6%F3%E1%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B2%E2%F3%E0%F3%B2%FD%F0%E6%F7%FC%F7%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%BC%B0%BE%B0%FF%E1%F5%C5%E0%FD%E6%F7%B0%A8%B0%D7%E1%F1%E0%FB%F0%F7%B2%FE%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%F1%FD%E0%E0%F7%F1%E6%F3%B2%EB%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C0%F7%E1%E2%FD%FC%F6%F7%E0%BC%B2%C1%FB%B2%F6%E7%F6%F3%E1%BE%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C1%F7%F5%E7%FB%E0%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B2%F3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%DE%FD%F3%F6%FB%FC%F5%B0%A8%B0%D1%F3%E0%F5%F3%FC%F6%FD%BC%B2%D7%E1%E2%F7%E0%F7%BE%B2%E2%FD%E0%B2%F4%F3%E4%FD%E0%BC%BC%BC%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%E1%B0%A8%B0%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%D1%FD%E0%E0%F7%F1%E6%B0%A8%B0%D1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%DB%FC%F1%FD%E0%E0%F7%F1%E6%B0%A8%B0%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%E0%E7%F1%FB%F5%E0%F3%FF%F3%B0%BE%B0%FF%E1%F5%D1%FA%F7%F1%F9%B0%A8%B0%D1%FD%FF%E2%E0%FD%F0%F3%E0%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%B2%FE%F3%E1%B2%E1%FD%FE%E7%F1%FB%FD%FC%F7%E1%B0%BE%B0%FF%E1%F5%C0%F7%F0%FD%FD%E6%B0%A8%B0%D8%E7%F5%F3%E0%B2%FD%E6%E0%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B0%D7%FE%B2%F8%E7%F7%F5%FD%B2%FA%F3%B2%E6%F7%E0%FF%FB%FC%F3%F6%FD%BC%B2%C6%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F7%E1%B2%B7%E1%BC%B2%D3%F1%FB%F7%E0%E6%FD%E1%A8%B2%B7%E1%B2%F6%F7%B2%B7%E1%BC%B0%BE%B0%FF%E1%F5%C1%F7%FE%F7%F1%E6%C5%FD%E0%F6%B0%A8%B0%DA%F3%E8%B2%F1%FE%FB%F1%B2%F7%FC%B2%F7%FE%B2%F1%E7%F3%F6%E0%F3%F6%FD%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%E2%F3%E0%F3%B2%E4%F7%E0%B2%FE%F3%B2%F6%F7%F4%FB%FC%FB%F1%FBa%FC%B0%BE%B0%FF%E1%F5%DA%FD%E0%FB%E8%FD%FC%E6%F3%FE%E1%B0%A8%B0%DA%FD%E0%FB%E8%FD%FC%E6%F3%FE%F7%E1%B0%BE%B0%FF%E1%F5%C4%F7%E0%E6%FB%F1%F3%FE%E1%B0%A8%B0%C4%F7%E0%E6%FB%F1%F3%FE%F7%E1%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%D6%F7%F4%FB%FC%FB%E6%FB%FD%FC%E1%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%BD%FD%F1%E7%FE%E6%F3%E0%B2%F6%F7%F4%FB%FC%FB%F1%FB%FD%FC%F7%E1%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%D0%F3%F1%F9%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%BD%FD%F1%E7%FE%E6%F3%E0%B2%FB%FF%F3%F5%F7%FC%B2%F6%F7%B2%F4%FD%FC%F6%FD%B0%BE%B0%FF%E1%F5%C1%FD%FE%E7%E6%FB%FD%FC%C5%FD%E0%F6%B0%A8%B0%C2%F3%FE%F3%F0%E0%F3%B0%EF%EF</div>
+            
+            
+            
+            
+            <div class="crucigrama-bns js-hidden">Su navegador no es compatible con esta herramienta.</div>
+        </div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo62x9qn-mi2lbq59y</odePageId>
+      <odeBlockId>block-1776580648669-vxpu87sw8</odeBlockId>
+      <blockName>Formulario</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo62x9qn-mi2lbq59y</odePageId>
+          <odeBlockId>block-1776580648669-vxpu87sw8</odeBlockId>
+          <odeIdeviceId>idevice-1776580648667-udjc658ft</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1776580648667-udjc658ft" data-evaluationb="false" data-evaluationid="c4bca9c9-ff92-4663-96a4-833936e0fd8a"></div>
+            <div id="frmMainContainer-idevice-1776580648667-udjc658ft" class="form-IDevice" data-id="idevice-1776580648667-udjc658ft">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Responde a las preguntas del cuestionario</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-1776580648667-udjc658ft">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1776580648667-udjc658ft" style="display:none;">
+                      <button  id="frmStartGame-idevice-1776580648667-udjc658ft" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1776580648667-udjc658ft" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1776580648667-udjc658ft" > </div>
+                        <div id="frmCover-idevice-1776580648667-udjc658ft" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1776580648667-udjc658ft" class="form-results-container inline">
+                        <div id="form-score-idevice-1776580648667-udjc658ft" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-1776580648667-udjc658ft" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1776580648667-udjc658ft" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-1776580648667-udjc658ft" data-pass-rate="" />
+                        <input id="form-button-reset-idevice-1776580648667-udjc658ft" type="button" value="Reiniciar"
+                            data-id="idevice-1776580648667-udjc658ft" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-1776580648667-udjc658ft" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-1776580648667-udjc658ft" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer">
+                    <div class="Games-GetScore">
+                        <input id="frmPSendScore-idevice-1776580648667-udjc658ft" type="button" value="Guardar la puntuación" class="feedbackbutton Games-SendScore" style="display:none"/> <span class="Games-RepeatActivity"></span>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776580648667-udjc658ft","evaluation":false,"evaluationID":"c4bca9c9-ff92-4663-96a4-833936e0fd8a","repeatActivity":true,"isScorm":0,"textButtonScorm":"Guardar la puntuación","weighted":100,"msgs":{"msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgYouScore":"Tu puntuación es","msgScore":"Puntuación","msgWeight":"Peso","msgYouLastScore":"La última puntuación guardada es","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgActityComply":"Ya ha realizado esta actividad.","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgTypeGame":"Formulario","msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgSaveScore":"Guardar la puntuación","msgResult":"Resultado","msgCheck":"Comprobar","msgReset":"Reiniciar","msgShowAnswers":"Mostrar respuestas","msgTestResultPass":"¡Felicidades! Has pasado la prueba","msgTestResultNotPass":"Lo siento. Has fallado la prueba","msgTrueFalseHelp":"Di si la afirmación es verdadera o falsa","msgDropdownHelp":"Elige la respuesta correcta entre las opciones propuestas","msgFillHelp":"Rellena los espacios en blanco con la palabra apropiada","msgSingleSelectionHelp":"Opción múltiple con solo una respuesta correcta","msgMultipleSelectionHelp":"Opción múltiple con varias respuestas correctas","msgPlayStart":"Pulsa aquí para empezar","msgTrue":"Verdadero","msgFalse":"Falso","msgNext":"Siguiente","msgPrevious":"Anterior","msgSuggestion":"Sugerencia"},"id":"idevice-1776580648667-udjc658ft","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"<p>Responde a las preguntas del cuestionario</p>","questionsData":[{"id":"1776580694835-BES5U","activityType":"true-false","baseText":"<p>Ligirón es el verdadero nombre de Aquiles.</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"0","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1776580767666-9988A","activityType":"fill","baseText":"<p>Tío de Aquiles por parte materna.</p>","feedbackRight":"Poseidón","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0},{"id":"1776580922281-MUNNW","activityType":"dropdown","baseText":"<p>Nereida, hermana de Tetis, casada con la divinidad del mar</p>\n<p><u>Anfítrite</u></p>","feedbackRight":"Anfítrite","feedbackWrong":"","suggestion":"","wrongAnswersValue":"Atalanta|Ártemis|Andrómaca","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0}],"passRate":5,"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
